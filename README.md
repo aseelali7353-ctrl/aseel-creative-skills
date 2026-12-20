@@ -46,5 +46,25 @@ This repository will continue to grow with new skills, workflow updates, and pra
 2. Upload the `.zip` archive directly to Claude as-is (do not extract it).
 3. Watch the YouTube tutorial above for usage steps, then specify your target style (motion graphics, explainer hook, documentary, horror, religious, etc.) along with your idea or script to generate tailored scenes and prompts.
 
+### 5. Religious Stories Skill for Claude
+- **File:** `aseel-religious-stories.zip`
+- **Description:** Skill package for creating structured religious story videos, including prophets' stories, Islamic history, and reflective narrative scripts with strong opening hooks.
+- **YouTube Tutorial:** [Watch the tutorial on Aseel Creative](https://youtu.be/CnrCr5WMCJM)
+
+#### How to Use
+1. Download `aseel-religious-stories.zip` from this repository.
+2. Upload the `.zip` archive directly to Claude as-is (do not extract it).
+3. Watch the YouTube tutorial above for usage steps, then enter your topic or story idea to generate structured religious scripts, scenes, and prompts.
+
+### 6. Roblox Stories Video Skill (v2.5)
+- **File:** `aseel-roblox-stories-v2.5.zip`
+- **Description:** Skill package (v2.5) for creating Roblox-style story videos, dynamic scripts, and structured scene prompts.
+- **YouTube Tutorial:** [Watch the tutorial on Aseel Creative](https://youtu.be/hZzC3eUUiY4)
+
+#### How to Use
+1. Download `aseel-roblox-stories-v2.5.zip` from this repository.
+2. Upload the `.zip` archive directly to Claude as-is (do not extract it).
+3. Watch the YouTube tutorial above for usage steps, then enter your story idea to generate structured Roblox story scenes and prompts.
+
 ---
 📺 **YouTube Channel:** [Aseel Creative](https://www.youtube.com/@AseelCreative)
